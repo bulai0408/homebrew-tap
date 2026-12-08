@@ -1,9 +1,9 @@
 class Kr < Formula
   desc "Build and test Apple projects with shared machine resource queues"
   homepage "https://github.com/bulai0408/homebrew-tap"
-  url "https://github.com/bulai0408/homebrew-tap/releases/download/v0.1.6/kr-0.1.6-aarch64-apple-darwin.tar.gz"
-  version "0.1.6"
-  sha256 "c7409946a43a737b5f69d45b2c80700d98106e92f2128e3a3dc4a1b4319eff10"
+  url "https://github.com/bulai0408/homebrew-tap/releases/download/v0.1.7/kr-0.1.7-aarch64-apple-darwin.tar.gz"
+  version "0.1.7"
+  sha256 "79b16968c280ebb7e1765dcb7a3ce6f02ba59069b509ca96ffc931e1ee9389a9"
 
   depends_on :macos
   depends_on arch: :arm64
